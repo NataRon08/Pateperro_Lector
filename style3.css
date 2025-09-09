@@ -1,0 +1,435 @@
+/* Reset y fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header - Igual que la página principal */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #8e44ad;
+    object-fit: cover;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8e44ad;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    color: #8e44ad;
+    background: rgba(142, 68, 173, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Título principal */
+main h1 {
+    color: #8e44ad;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+main h1::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #8e44ad, #3498db);
+    border-radius: 2px;
+}
+
+/* Párrafo introductorio */
+main p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #34495e;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulario - Más sencillo */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+fieldset {
+    border: 2px solid #8e44ad;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #8e44ad;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Labels y inputs más sencillos */
+label {
+    display: block;
+    color: #2c3e50;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Georgia', serif;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #8e44ad;
+    outline: none;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Botones más sencillos */
+button {
+    background: #8e44ad;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px 10px 10px 0;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background: #9b59b6;
+}
+
+button[type="reset"] {
+    background: #95a5a6;
+}
+
+button[type="reset"]:hover {
+    background: #7f8c8d;
+}
+
+/* Sección de redes sociales */
+h2 {
+    color: #8e44ad;
+    font-size: 28px;
+    text-align: center;
+    margin: 40px 0 20px 0;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #8e44ad, #3498db);
+    border-radius: 2px;
+}
+
+/* Navegación de redes sociales más sencilla */
+main nav {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+main nav li {
+    list-style: none;
+}
+
+main nav li a {
+    display: inline-block;
+    background: #8e44ad;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+main nav li a:hover {
+    background: #9b59b6;
+    transform: translateY(-2px);
+}
+
+/* Información de contacto */
+h3 {
+    color: #2c3e50;
+    font-size: 18px;
+    text-align: center;
+    margin: 15px 0;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+/* Footer - Igual que la página principal */
+footer {
+        background-color: rgba(171, 206, 241, 0.95);
+        color: #070707;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 60px;
+        }
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    main {
+        padding: 20px 15px;
+    }
+    
+    form {
+        padding: 20px;
+    }
+    
+    fieldset {
+        padding: 15px;
+    }
+    
+    main nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    main h1 {
+        font-size: 28px;
+    }
+    
+    h2 {
+        font-size: 24px;
+    }
+    
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 24px;
+    }
+    
+    nav a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    
+    main h1 {
+        font-size: 24px;
+    }
+    
+    main p {
+        font-size: 16px;
+        padding: 15px;
+    }
+}
+
+         /* ========================================
+   MENÚ RESPONSIVE
+   ======================================== */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ecf0f1;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+.menu-toggle:hover {
+    color: #3498db;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    
+    nav ul {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #f6f7f8;
+        flex-direction: column;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    
+    nav ul.nav-open {
+        max-height: 300px;
+    }
+    
+    nav ul li {
+        width: 100%;
+    }
+    
+    nav ul a {
+        display: block;
+        padding: 15px 20px;
+        border-bottom: 1px solid #34495e;
+        width: 100%;
+    }
+    
+    nav ul a:hover {
+        background-color: #34495e;
+    }
+    
+    .container {
+        position: relative;
+    }
+}
+/* ========================================
+   EFECTOS DE SCROLL
+   ======================================== */
+
+/* Header con efecto scroll */
+.header-scrolled {
+    background-color: rgba(171, 206, 241, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+/* Animaciones de entrada */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.animate-on-scroll.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+} 

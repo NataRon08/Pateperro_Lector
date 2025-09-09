@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Li</title>
+    <link rel="stylesheet" href="/audiolibros.css">
+</head>
+<body> 
+    <header>
+        <div class="container"> 
+            <div class="logo">
+            <img src="Violeta.jpeg" alt="Pateperro Lector Logo">
+            <div class="logo-text">Pateperro Lector</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienes-somos.html">Quiénes somos</a></li>
+                    <li><a href="audiolibros.html">+ Audiolibros</a></li>
+                    <li><a href="contactanos.html">Contáctanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+ <div class="main-container">
+            <div class="page-title">
+                <h1>Escucha más Audio libros</h1>
+            </div>
+
+            <div class="audiobooks-masonry">
+                <!-- Canto yo y la montaña baila -->
+                <div class="audiobook-card card-tall">
+                    <div class="book-cover cover-1">
+                        <img src="canto.jpeg" alt="Canto yo y la montaña baila - Portada">
+                    </div>
+                    <div class="book-content">
+                        <h2 class="book-title">Canto yo y la montaña baila</h2>
+                        <div class="book-author">Irene Solà</div>
+                        <div class="book-genre">Novela</div>
+                        <div class="book-description">
+                            Una obra poética y profunda que nos transporta a través de las voces de la naturaleza y los personajes que habitan en ella. Una novela que canta a la vida, la muerte y la memoria a través de paisajes montañosos llenos de magia y misterio.
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn-primary" onclick="playAudio('canto-montana')">
+                                ▶ Reproducir
+                            </button>
+                        </div>
+                        <div class="book-stats">
+                            <div class="stat">
+                                <span class="stat-value">4h 20m</span>
+                                <span class="stat-label">Duración</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">12</span>
+                                <span class="stat-label">Capítulos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">★★★★☆</span>
+                                <span class="stat-label">Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frankenstein -->
+                <div class="audiobook-card card-medium">
+                    <div class="book-cover cover-2">
+                        <img src="frankenstein.jpg" alt="Frankenstein - Portada">
+                    </div>
+                    <div class="book-content">
+                        <h2 class="book-title">Frankenstein</h2>
+                        <div class="book-author">Mary Shelley</div>
+                        <div class="book-genre">Novela</div>
+                        <div class="book-description">
+                            El clásico absoluto de la literatura gótica y ciencia ficción. La historia del científico Victor Frankenstein y su creación artificial que reflexiona sobre la naturaleza humana.
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn-primary" onclick="playAudio('frankenstein')">
+                                ▶ Reproducir
+                            </button>
+                        </div>
+                        <div class="book-stats">
+                            <div class="stat">
+                                <span class="stat-value">8h 15m</span>
+                                <span class="stat-label">Duración</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">24</span>
+                                <span class="stat-label">Capítulos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">★★★★★</span>
+                                <span class="stat-label">Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formas Breves -->
+                <div class="audiobook-card card-short">
+                    <div class="book-cover cover-3">
+                        <img src="formas.jpg" alt="Formas Breves - Portada">
+                    </div>
+                    <div class="book-content">
+                        <h2 class="book-title">Formas Breves</h2>
+                        <div class="book-author">Ricardo Piglia</div>
+                        <div class="book-genre">Ensayo</div>
+                        <div class="book-description">
+                            Una colección magistral de ensayos sobre la teoría del cuento y la literatura.
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn-primary" onclick="playAudio('formas-breves')">
+                                ▶ Reproducir
+                            </button>
+                        </div>
+                        <div class="book-stats">
+                            <div class="stat">
+                                <span class="stat-value">3h 45m</span>
+                                <span class="stat-label">Duración</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">8</span>
+                                <span class="stat-label">Ensayos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">★★★★☆</span>
+                                <span class="stat-label">Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+</main>
+    <script src="scriptaudios.js"></script>
+</body>
+<footer>
+        <p>&copy; 2025 Pateperro Lector. Todos los derechos reservados.</p>
+        <p>Audiolibros con dominio público, sin ánimo de lucro y voluntario</p>
+    </footer>
+</html>
